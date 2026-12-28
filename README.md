@@ -5,10 +5,15 @@
 ![GDScript](https://img.shields.io/badge/GDScript-355570?style=flat&logo=godotengine&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat&logo=linux&logoColor=white)
 ![Completed](https://img.shields.io/badge/Completed-239120?style=flat)
+![Web](https://img.shields.io/badge/Web-E34F26?style=flat&logo=html5&logoColor=white)
 
 This project is a 2D clicker game developed within a single day using the **Godot Engine 4.5.1**. It explores the intersection of incremental mechanics and environmental storytelling through visual degradation.
+
+## Screenshot
+
+[![Stone counter and upgrade shop](docs/screenshots/gameplay.png)](docs/screenshots/gameplay.png)
 
 ---
 
